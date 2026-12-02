@@ -111,6 +111,13 @@ header{
 #footer p{
   max-width: 70%;
 }
+#nyu-logo{
+  width: 35px;
+  display: none;
+}
+#nyu-logo img{
+  width: 100%;
+}
 #social-link{
   display: flex;
   gap: 10px;
@@ -334,6 +341,10 @@ a:hover{
     line-height: 120%;
 }
 
+.forum-link{
+    color: var(--nyu-purple);
+    font-style: italic;
+}
 
 
 
@@ -353,10 +364,19 @@ a:hover{
       margin-left: 20px;
       display: block;
     }
+    #header-right{
+      justify-content: flex-end;
+      align-items: center;
+    }
+    #nyu-logo{
+      margin-right: 20px;
+      display: block;
+    }
     #menu-icon img{
       width: 100%;
     }
 }
+
 
 /* MOBILE */
 
@@ -375,15 +395,18 @@ a:hover{
     #open-call{
       font-size: 30px;
     }
-    #social-link{
+    /* #social-link{
       flex-direction: column;
       align-items: center;
-    }
-    #spacer-line{
+    } */
+    /* #spacer-line{
       display: none;
-    }
+    } */
     #sub-info{
       width: 350px;
       font-size: 17px;
+    }
+    #footer p{
+      max-width: 100%;
     }
 }
