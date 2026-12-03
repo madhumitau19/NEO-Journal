@@ -32,9 +32,7 @@ ul{
 }
 em{
     display: block;
-    font-size: 20px;
     margin-bottom: 10px;
-    text-align: left;
 }
 em a{
     text-decoration: underline;
