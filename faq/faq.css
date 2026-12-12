@@ -1,0 +1,57 @@
+/* #footer{
+    position: fixed;
+    bottom: 0px;
+} */
+:root{
+  --nyu-purple: #57068C;
+  --border-grey: rgb(190, 190, 190);
+}
+#faq-content{
+    margin-top: 100px;
+    text-align: justify;
+    /* width: 480px;
+    margin-left: calc(50dvw - 240px); */
+    font-size: 16px;
+    margin-bottom: 30px; 
+    line-height: 24px;
+    width: 45%;
+    margin-left: 27.5%;
+}
+.sub-head{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 120%;
+}
+.question{
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+.answer{
+    margin-bottom: 15px;
+}
+.in-text-link{
+    color: var(--nyu-purple);
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 800px){
+    #footer{
+        position: static;
+    }
+    #faq-content{
+        width: 100%;
+        padding-left: 25px;
+        padding-right: 25px;
+        margin-left: 0px;
+    }
+}

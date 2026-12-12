@@ -55,9 +55,10 @@ header{
 #past-issue-list{
   position: fixed;
   top: 65px;
-  right: 20px;
-  border: var(--border-grey) solid 1px;
-  width: 95px;
+  right: 0px;
+  border-bottom: var(--border-grey) solid 1px;
+  border-left: var(--border-grey) solid 1px;
+  width: 21vw;
   border-radius: 0px 0px 20px 20px;
   display: none;
   flex-direction: column;
@@ -127,7 +128,10 @@ header{
 }
 #nyu-logo{
   width: 35px;
-  display: none;
+  height: 35px;
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
 }
 #nyu-logo img{
   width: 100%;
@@ -169,14 +173,16 @@ header{
   width: 100%;
 }
 #header-left, #header-mid, #header-right{
-  width: 33.33%;
   display: flex;
+  align-items: center;
 }
 #header-mid{
   justify-content: center;
+  width: 20%;
 }
 #header-left, #header-right{
   justify-content: space-between;
+  width: 40%;
 }
 
 #intro{
@@ -387,6 +393,7 @@ a:hover{
     #nyu-logo{
       margin-right: 20px;
       display: block;
+      max-width: 35px;
     }
     #menu-icon img{
       width: 100%;
