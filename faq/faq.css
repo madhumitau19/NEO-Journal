@@ -28,6 +28,7 @@
 .question{
     margin-bottom: 15px;
     font-weight: 500;
+    color: var(--nyu-purple);
 }
 .answer{
     margin-bottom: 15px;
