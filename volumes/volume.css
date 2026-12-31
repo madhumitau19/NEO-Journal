@@ -57,7 +57,7 @@ body{
     margin-bottom: 20px;
 }
 .main-text{
-    text-align: justify;
+    text-align: left;
     font-size: 16px;
     line-height: 24px;
     margin-left: 20%;
