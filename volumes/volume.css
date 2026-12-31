@@ -103,6 +103,9 @@ body{
     max-width: 80%;
     color: var(--nyu-purple)
 }
+.figs img{
+    width: 100%;
+}
 .indent{
     margin-left: 20px;
     margin-right: 20px;
